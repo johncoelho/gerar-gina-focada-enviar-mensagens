@@ -1,0 +1,1635 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Página tech-noir para enviar mensagens positivas para 2026 com persistência no Supabase.">
+  <title>Gerar Gina Focada - Mensagens Positivas 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+    :root {
+      --bg: #06070d;
+      --bg-2: #0b1020;
+      --panel: rgba(11, 16, 32, 0.66);
+      --panel-strong: rgba(9, 14, 27, 0.86);
+      --line: rgba(143, 181, 255, 0.18);
+      --line-strong: rgba(143, 181, 255, 0.3);
+      --text: #e8eeff;
+      --muted: #9ca8c7;
+      --soft: #c8d4ff;
+      --accent: #7cf3d5;
+      --accent-2: #88a7ff;
+      --accent-3: #f7cf74;
+      --danger: #ff6f91;
+      --success: #5ef0a8;
+      --shadow: 0 30px 80px rgba(0, 0, 0, 0.48);
+      --radius: 24px;
+      --radius-sm: 16px;
+      --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: "Space Grotesk", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background:
+        radial-gradient(circle at 20% 18%, rgba(124, 243, 213, 0.14), transparent 24%),
+        radial-gradient(circle at 78% 14%, rgba(136, 167, 255, 0.16), transparent 26%),
+        radial-gradient(circle at 62% 78%, rgba(247, 207, 116, 0.08), transparent 26%),
+        linear-gradient(180deg, #05060b 0%, #0a0e18 50%, #04050a 100%);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: var(--sans);
+      background:
+        radial-gradient(circle at 18% 14%, rgba(136, 167, 255, 0.09), transparent 20%),
+        radial-gradient(circle at 82% 12%, rgba(124, 243, 213, 0.1), transparent 24%),
+        radial-gradient(circle at 50% 85%, rgba(255, 111, 145, 0.06), transparent 28%),
+        linear-gradient(180deg, rgba(5, 6, 11, 0.98), rgba(6, 10, 19, 0.94));
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::before {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(124, 243, 213, 0.14), transparent 12%),
+        radial-gradient(circle at 88% 22%, rgba(136, 167, 255, 0.18), transparent 16%),
+        radial-gradient(circle at 70% 80%, rgba(247, 207, 116, 0.08), transparent 18%),
+        radial-gradient(circle at 32% 76%, rgba(255, 111, 145, 0.08), transparent 16%);
+      filter: blur(18px);
+      opacity: 0.9;
+      animation: drift 20s ease-in-out infinite alternate;
+    }
+
+    body::after {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      opacity: 0.12;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,0.95), rgba(0,0,0,0.2));
+    }
+
+    @keyframes drift {
+      from {
+        transform: translate3d(-1.5%, -1%, 0) scale(1);
+      }
+      to {
+        transform: translate3d(1.8%, 1.4%, 0) scale(1.05);
+      }
+    }
+
+    .orb {
+      position: fixed;
+      z-index: 0;
+      border-radius: 999px;
+      filter: blur(8px);
+      opacity: 0.52;
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .orb.one {
+      width: 280px;
+      height: 280px;
+      left: -90px;
+      top: 140px;
+      background: radial-gradient(circle at 35% 35%, rgba(124, 243, 213, 0.7), rgba(124, 243, 213, 0.08) 65%, transparent 72%);
+      animation: floatA 14s ease-in-out infinite alternate;
+    }
+
+    .orb.two {
+      width: 340px;
+      height: 340px;
+      right: -120px;
+      top: 86px;
+      background: radial-gradient(circle at 35% 35%, rgba(136, 167, 255, 0.6), rgba(136, 167, 255, 0.1) 66%, transparent 72%);
+      animation: floatB 16s ease-in-out infinite alternate;
+    }
+
+    .orb.three {
+      width: 220px;
+      height: 220px;
+      right: 12%;
+      bottom: 5%;
+      background: radial-gradient(circle at 35% 35%, rgba(247, 207, 116, 0.48), rgba(247, 207, 116, 0.08) 68%, transparent 74%);
+      animation: floatC 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes floatA {
+      from { transform: translateY(0) translateX(0) scale(1); }
+      to { transform: translateY(28px) translateX(22px) scale(1.06); }
+    }
+    @keyframes floatB {
+      from { transform: translateY(0) translateX(0) scale(1); }
+      to { transform: translateY(34px) translateX(-18px) scale(1.07); }
+    }
+    @keyframes floatC {
+      from { transform: translateY(0) translateX(0) scale(1); }
+      to { transform: translateY(-24px) translateX(-14px) scale(1.08); }
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 40px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(7, 10, 18, 0.52);
+      backdrop-filter: blur(16px);
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .sigil {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(124, 243, 213, 0.3);
+      background:
+        linear-gradient(145deg, rgba(124, 243, 213, 0.14), rgba(136, 167, 255, 0.1)),
+        rgba(255, 255, 255, 0.02);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.08),
+        0 0 0 1px rgba(255, 255, 255, 0.03),
+        0 18px 36px rgba(0, 0, 0, 0.25);
+      flex: 0 0 auto;
+    }
+
+    .sigil svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--accent);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1rem, 2vw, 1.1rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-family: var(--mono);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--soft);
+      font-size: 0.84rem;
+      font-family: var(--mono);
+      white-space: nowrap;
+    }
+
+    .chip strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 4px rgba(94, 240, 168, 0.12);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .panel {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(19, 24, 41, 0.82), rgba(9, 14, 24, 0.86));
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background:
+        linear-gradient(135deg, rgba(255,255,255,0.08), transparent 24%),
+        linear-gradient(315deg, rgba(124,243,213,0.08), transparent 40%);
+      pointer-events: none;
+    }
+
+    .hero-copy {
+      padding: 30px;
+      min-height: 100%;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(124, 243, 213, 0.26);
+      background: rgba(124, 243, 213, 0.08);
+      color: #c8fff1;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(124, 243, 213, 0.12);
+    }
+
+    .hero h2 {
+      margin: 18px 0 14px;
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      line-height: 0.94;
+      letter-spacing: -0.05em;
+      max-width: 10ch;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.5vw, 1.06rem);
+      line-height: 1.7;
+    }
+
+    .hero-metrics {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .metric {
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.04);
+      min-height: 88px;
+    }
+
+    .metric .value {
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 6px;
+    }
+
+    .metric .label {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.4;
+      font-family: var(--mono);
+    }
+
+    .side-card {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      min-height: 100%;
+    }
+
+    .side-head {
+      padding: 24px 24px 0;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .side-head h3 {
+      margin: 8px 0 8px;
+      font-size: 1.3rem;
+    }
+
+    .side-head p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .radar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      position: relative;
+      flex: 0 0 auto;
+      border: 1px solid rgba(124, 243, 213, 0.2);
+      background:
+        radial-gradient(circle at 50% 50%, rgba(124, 243, 213, 0.18), transparent 58%),
+        conic-gradient(from 0deg, rgba(124, 243, 213, 0.06), rgba(136, 167, 255, 0.38), rgba(124, 243, 213, 0.06));
+      box-shadow:
+        inset 0 0 24px rgba(124, 243, 213, 0.09),
+        0 0 30px rgba(136, 167, 255, 0.12);
+      isolation: isolate;
+    }
+
+    .radar::before,
+    .radar::after {
+      content: "";
+      position: absolute;
+      inset: 16px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .radar::after {
+      inset: 34px;
+    }
+
+    .radar .sweep {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background:
+        linear-gradient(90deg, transparent 48%, rgba(124, 243, 213, 0.42) 49%, rgba(124, 243, 213, 0.02) 50%, transparent 52%),
+        radial-gradient(circle at 50% 50%, transparent 54%, rgba(124, 243, 213, 0.18) 55%, transparent 56%);
+      animation: spin 6.5s linear infinite;
+      mix-blend-mode: screen;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .card {
+      padding: 22px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+    }
+
+    .card .subtle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.96rem;
+    }
+
+    .form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: #b6c3e8;
+      font-family: var(--mono);
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(5, 8, 16, 0.72);
+      color: var(--text);
+      border-radius: 16px;
+      padding: 14px 15px;
+      font: inherit;
+      outline: none;
+      transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+    }
+
+    textarea {
+      min-height: 190px;
+      resize: vertical;
+      line-height: 1.65;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: rgba(160, 173, 205, 0.6);
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: rgba(124, 243, 213, 0.55);
+      box-shadow:
+        0 0 0 4px rgba(124, 243, 213, 0.1),
+        inset 0 1px 0 rgba(255,255,255,0.06);
+      transform: translateY(-1px);
+      background: rgba(8, 12, 22, 0.86);
+    }
+
+    .helper {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 4px;
+    }
+
+    .button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 13px 18px;
+      color: #061018;
+      font: inherit;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease, filter 180ms ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      justify-content: center;
+      min-height: 48px;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.03);
+    }
+
+    .button:active {
+      transform: translateY(0);
+    }
+
+    .button.primary {
+      background: linear-gradient(135deg, #7cf3d5, #88a7ff);
+      box-shadow: 0 18px 40px rgba(124, 243, 213, 0.16);
+    }
+
+    .button.secondary {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .button:disabled {
+      opacity: 0.6;
+      cursor: wait;
+      transform: none;
+    }
+
+    .spinner {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid rgba(6, 16, 24, 0.28);
+      border-top-color: rgba(6, 16, 24, 0.9);
+      animation: spin 0.8s linear infinite;
+    }
+
+    .preview {
+      display: grid;
+      gap: 16px;
+      align-content: start;
+    }
+
+    .preview-card {
+      padding: 20px;
+      min-height: 100%;
+    }
+
+    .preview-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .preview-head h4 {
+      margin: 0;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .preview-badge {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #dffbf1;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: rgba(94, 240, 168, 0.12);
+      border: 1px solid rgba(94, 240, 168, 0.2);
+    }
+
+    .signal {
+      padding: 18px;
+      border-radius: 20px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03)),
+        rgba(3, 7, 14, 0.66);
+      border: 1px solid rgba(255,255,255,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .signal::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 0%, rgba(124,243,213,0.08) 48%, transparent 66%);
+      transform: translateX(-100%);
+      animation: scan 5.5s linear infinite;
+    }
+
+    @keyframes scan {
+      0% { transform: translateX(-100%); }
+      40% { transform: translateX(110%); }
+      100% { transform: translateX(110%); }
+    }
+
+    .signal > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .signal .line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(255,255,255,0.04);
+      color: var(--soft);
+      font-size: 0.78rem;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .tag.accent {
+      color: #dffcf7;
+      border-color: rgba(124, 243, 213, 0.24);
+      background: rgba(124, 243, 213, 0.08);
+    }
+
+    .preview-message {
+      margin: 0 0 16px;
+      font-size: 1.18rem;
+      line-height: 1.7;
+      color: var(--text);
+      white-space: pre-wrap;
+      min-height: 4.8em;
+    }
+
+    .preview-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .meta-box {
+      padding: 12px 13px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+    }
+
+    .meta-box .k {
+      display: block;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .meta-box .v {
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .section {
+      margin-top: 18px;
+      padding: 22px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h3 {
+      margin: 0;
+      font-size: 1.18rem;
+    }
+
+    .section-head p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .section-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--soft);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+    }
+
+    .feed {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .entry {
+      padding: 16px;
+      border-radius: 18px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.025)),
+        rgba(6, 10, 18, 0.78);
+      border: 1px solid rgba(255,255,255,0.07);
+      min-height: 180px;
+      display: grid;
+      align-content: start;
+      gap: 12px;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: start;
+    }
+
+    .entry-name {
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .entry-time {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-family: var(--mono);
+      text-align: right;
+    }
+
+    .entry-text {
+      margin: 0;
+      color: var(--soft);
+      line-height: 1.65;
+      font-size: 0.96rem;
+      white-space: pre-wrap;
+    }
+
+    .entry-footer {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .empty,
+    .loader,
+    .error-block {
+      padding: 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .loader {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .loader::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.08) 50%, transparent 100%);
+      transform: translateX(-100%);
+      animation: sweep 1.3s ease-in-out infinite;
+    }
+
+    @keyframes sweep {
+      100% { transform: translateX(100%); }
+    }
+
+    .skeleton {
+      height: 16px;
+      margin-bottom: 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.07);
+    }
+
+    .skeleton.short {
+      width: 42%;
+    }
+
+    .skeleton.mid {
+      width: 68%;
+    }
+
+    .skeleton.long {
+      width: 86%;
+      height: 70px;
+      border-radius: 16px;
+    }
+
+    .toast-stack {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      display: grid;
+      gap: 12px;
+      z-index: 20;
+      width: min(360px, calc(100vw - 36px));
+    }
+
+    .toast {
+      padding: 14px 16px;
+      border-radius: 18px;
+      backdrop-filter: blur(16px);
+      background: rgba(9, 13, 24, 0.86);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 6px;
+      animation: pop 220ms ease-out;
+    }
+
+    @keyframes pop {
+      from { transform: translateY(8px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .toast.success {
+      border-color: rgba(94, 240, 168, 0.22);
+    }
+
+    .toast.error {
+      border-color: rgba(255, 111, 145, 0.22);
+    }
+
+    .toast .title {
+      font-weight: 700;
+    }
+
+    .toast .body {
+      color: var(--muted);
+      line-height: 1.5;
+      font-size: 0.94rem;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .footer {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      text-align: center;
+      line-height: 1.7;
+      padding-bottom: 12px;
+    }
+
+    .footer strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    @media (max-width: 1024px) {
+      .hero,
+      .form-grid,
+      .feed {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h2 {
+        max-width: 12ch;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        width: min(100% - 18px, 1180px);
+        padding-top: 16px;
+      }
+
+      .topbar {
+        border-radius: 28px;
+        padding: 14px 14px;
+      }
+
+      .hero-copy,
+      .card,
+      .section {
+        padding: 18px;
+      }
+
+      .hero h2 {
+        font-size: clamp(2.2rem, 14vw, 3.6rem);
+      }
+
+      .hero-metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .field-row {
+        grid-template-columns: 1fr;
+      }
+
+      .top-actions {
+        justify-content: flex-start;
+      }
+
+      .topbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .preview-meta {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="orb one" aria-hidden="true"></div>
+  <div class="orb two" aria-hidden="true"></div>
+  <div class="orb three" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="sigil" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 16l8-8 8 8"></path>
+            <path d="M7 19h10"></path>
+            <path d="M12 8v13"></path>
+          </svg>
+        </div>
+        <div>
+          <h1>Gerar Gina Focada</h1>
+          <p>Mensagens positivas para 2026, salvas no Supabase.</p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div class="chip" title="Conexao">
+          <span class="status-dot" id="connectionDot"></span>
+          <span id="connectionLabel"><strong>Conectando</strong> ao mural</span>
+        </div>
+        <div class="chip" title="Base">
+          <span>Supabase</span>
+          <strong id="tableLabel">55407812_records</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <article class="panel hero-copy">
+        <span class="eyebrow">Positive signal / 2026</span>
+        <h2>Envie uma mensagem que ilumina a timeline.</h2>
+        <p>
+          Uma página tech-noir para registrar mensagens positivas, intenções e desejos de avanço.
+          O mural é salvo diretamente no Supabase e mostra as transmissões mais recentes em tempo quase real.
+        </p>
+
+        <div class="hero-metrics" aria-label="Indicadores do painel">
+          <div class="metric">
+            <div class="value" id="metricCount">--</div>
+            <div class="label">mensagens registradas no mural</div>
+          </div>
+          <div class="metric">
+            <div class="value" id="metricSync">--</div>
+            <div class="label">última sincronização confirmada</div>
+          </div>
+          <div class="metric">
+            <div class="value">2026</div>
+            <div class="label">ano alvo do envio positivo</div>
+          </div>
+        </div>
+      </article>
+
+      <aside class="panel side-card">
+        <div class="side-head">
+          <div>
+            <span class="eyebrow">Live comms</span>
+            <h3>Radar de boas notícias</h3>
+            <p>O painel reage ao que você escreve e mantém o tom da mensagem em destaque.</p>
+          </div>
+          <div class="radar" aria-hidden="true">
+            <div class="sweep"></div>
+          </div>
+        </div>
+        <div style="padding: 20px 24px 24px;">
+          <div class="signal">
+            <div class="line">
+              <span class="tag accent">glassmorphism</span>
+              <span class="tag">Supabase</span>
+              <span class="tag">Vanilla JS</span>
+            </div>
+            <div class="preview-message" id="previewLead">Escreva sua mensagem e veja a transmissão antes de enviar.</div>
+            <div class="preview-meta">
+              <div class="meta-box">
+                <span class="k">Remetente</span>
+                <span class="v" id="previewName">Nome ainda não definido</span>
+              </div>
+              <div class="meta-box">
+                <span class="k">Tom</span>
+                <span class="v" id="previewMood">Esperança</span>
+              </div>
+              <div class="meta-box">
+                <span class="k">Assunto</span>
+                <span class="v" id="previewSubject">Mensagem positiva para 2026</span>
+              </div>
+              <div class="meta-box">
+                <span class="k">Status</span>
+                <span class="v" id="previewState">Pronto para enviar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="form-grid">
+      <article class="panel card">
+        <h3>Compor transmissão</h3>
+        <p class="subtle">Preencha os dados e envie para o mural. O registro é persistido no Supabase como um payload JSON com os campos principais.</p>
+
+        <form class="form" id="messageForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Seu nome" maxlength="80" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" maxlength="120" required>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="mood">Tom</label>
+              <select id="mood" name="mood" required>
+                <option value="Esperança">Esperança</option>
+                <option value="Momentum">Momentum</option>
+                <option value="Gratidão">Gratidão</option>
+                <option value="Coragem">Coragem</option>
+                <option value="Calma">Calma</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="subject">Assunto</label>
+              <input id="subject" name="subject" type="text" placeholder="Mensagem positiva para 2026" maxlength="120" required>
+            </div>
+          </div>
+
+          <div class="field full">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" placeholder="Escreva uma mensagem positiva, breve ou longa, para deixar registrada no mural." minlength="12" maxlength="1200" required></textarea>
+            <div class="helper">Inclua intenção, incentivo e clareza. Quanto mais específica a mensagem, mais forte fica o sinal.</div>
+          </div>
+
+          <div class="field full">
+            <label for="note">Nota opcional</label>
+            <input id="note" name="note" type="text" placeholder="Ex.: dedicada à equipe, ao projeto ou a um objetivo pessoal" maxlength="140">
+            <div class="helper">Essa nota fica dentro do payload e ajuda a contextualizar a mensagem sem poluir a interface.</div>
+          </div>
+
+          <div class="actions">
+            <button class="button primary" id="submitButton" type="submit">
+              <span id="submitIcon">Enviar mensagem</span>
+            </button>
+            <button class="button secondary" id="refreshButton" type="button">Atualizar mural</button>
+          </div>
+
+          <div class="error-block" id="formFeedback" role="alert" aria-live="polite" hidden></div>
+        </form>
+      </article>
+
+      <aside class="panel preview-card">
+        <div class="preview-head">
+          <h4>Pré-visualização</h4>
+          <span class="preview-badge" id="previewBadge">Pronto</span>
+        </div>
+        <div class="signal">
+          <div class="line">
+            <span class="tag accent" id="previewTagName">Nome</span>
+            <span class="tag" id="previewTagEmail">email</span>
+          </div>
+          <p class="preview-message" id="previewMessage">
+            A sua mensagem aparecerá aqui enquanto você escreve.
+          </p>
+          <div class="preview-meta">
+            <div class="meta-box">
+              <span class="k">Timestamp</span>
+              <span class="v" id="previewTimestamp">Agora</span>
+            </div>
+            <div class="meta-box">
+              <span class="k">Destino</span>
+              <span class="v" id="previewNote">Sem nota adicional</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="panel section">
+      <div class="section-head">
+        <div>
+          <h3>Mural de transmissões</h3>
+          <p>As mensagens mais recentes ficam visíveis aqui. O carregamento mostra estados de progresso, sucesso e erro.</p>
+        </div>
+        <div class="section-actions">
+          <span class="status-pill" id="feedStatus">Aguardando sincronização</span>
+          <button class="button secondary" id="retryButton" type="button">Recarregar</button>
+        </div>
+      </div>
+
+      <div id="feed" class="feed" aria-live="polite"></div>
+    </section>
+
+    <div class="footer">
+      <div><strong>Deploy alvo:</strong> https://johncoelho.github.io/gerar-gina-focada-enviar-mensagens/</div>
+      <div><strong>Supabase table:</strong> 55407812_records | <strong>Storage:</strong> payload JSON com name, email, message e metadados.</div>
+    </div>
+  </main>
+
+  <div class="toast-stack" id="toastStack" aria-live="assertive" aria-atomic="true"></div>
+
+  <script type="module">
+    import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+    const SUPABASE_URL = 'https://lwaoxnjajxljxusxujku.supabase.co';
+    const SUPABASE_ANON_KEY = 'sb_publishable_DAh62u94eXqLOLJCe0mPXA_nykm2Xhd';
+    const TABLE_NAME = '55407812_records';
+    const DRAFT_KEY = 'gerar-gina-focada-enviar-mensagens:draft';
+
+    const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+      auth: {
+        persistSession: false,
+        autoRefreshToken: false,
+        detectSessionInUrl: false
+      }
+    });
+
+    const els = {
+      form: document.getElementById('messageForm'),
+      name: document.getElementById('name'),
+      email: document.getElementById('email'),
+      mood: document.getElementById('mood'),
+      subject: document.getElementById('subject'),
+      message: document.getElementById('message'),
+      note: document.getElementById('note'),
+      submitButton: document.getElementById('submitButton'),
+      submitIcon: document.getElementById('submitIcon'),
+      refreshButton: document.getElementById('refreshButton'),
+      retryButton: document.getElementById('retryButton'),
+      formFeedback: document.getElementById('formFeedback'),
+      feed: document.getElementById('feed'),
+      feedStatus: document.getElementById('feedStatus'),
+      connectionLabel: document.getElementById('connectionLabel'),
+      connectionDot: document.getElementById('connectionDot'),
+      metricCount: document.getElementById('metricCount'),
+      metricSync: document.getElementById('metricSync'),
+      previewLead: document.getElementById('previewLead'),
+      previewName: document.getElementById('previewName'),
+      previewMood: document.getElementById('previewMood'),
+      previewSubject: document.getElementById('previewSubject'),
+      previewState: document.getElementById('previewState'),
+      previewMessage: document.getElementById('previewMessage'),
+      previewTimestamp: document.getElementById('previewTimestamp'),
+      previewNote: document.getElementById('previewNote'),
+      previewTagName: document.getElementById('previewTagName'),
+      previewTagEmail: document.getElementById('previewTagEmail'),
+      previewBadge: document.getElementById('previewBadge'),
+      toastStack: document.getElementById('toastStack')
+    };
+
+    const state = {
+      loading: true,
+      sending: false,
+      entries: [],
+      count: null,
+      lastSync: null,
+      feedError: null
+    };
+
+    const messages = {
+      idle: 'Pronto para enviar',
+      typing: 'Rascunho em edição',
+      sending: 'Transmitindo sinal...',
+      success: 'Mensagem enviada com sucesso',
+      loading: 'Sincronizando mural...',
+      error: 'Falha ao salvar ou carregar'
+    };
+
+    const esc = (value) => String(value ?? '').trim();
+
+    function formatDate(value) {
+      if (!value) return 'Agora';
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return 'Agora';
+      return new Intl.DateTimeFormat('pt-BR', {
+        day: '2-digit',
+        month: 'short',
+        hour: '2-digit',
+        minute: '2-digit'
+      }).format(date);
+    }
+
+    function sanitizeEmail(value) {
+      return esc(value).toLowerCase();
+    }
+
+    function toast(type, title, body) {
+      const node = document.createElement('div');
+      node.className = `toast ${type}`;
+      node.innerHTML = `
+        <div class="title"></div>
+        <div class="body"></div>
+      `;
+      node.querySelector('.title').textContent = title;
+      node.querySelector('.body').textContent = body;
+      els.toastStack.appendChild(node);
+      window.setTimeout(() => {
+        node.style.opacity = '0';
+        node.style.transform = 'translateY(8px)';
+        node.style.transition = 'opacity 240ms ease, transform 240ms ease';
+      }, 3200);
+      window.setTimeout(() => node.remove(), 3600);
+    }
+
+    function setConnection(online, label) {
+      els.connectionDot.style.background = online ? 'var(--success)' : 'var(--danger)';
+      els.connectionDot.style.boxShadow = online
+        ? '0 0 0 4px rgba(94, 240, 168, 0.12)'
+        : '0 0 0 4px rgba(255, 111, 145, 0.14)';
+      els.connectionLabel.innerHTML = `<strong>${online ? 'Online' : 'Offline'}</strong> ${label}`;
+    }
+
+    function setStatus(text, tone = 'neutral') {
+      els.feedStatus.textContent = text;
+      els.previewBadge.textContent = tone === 'success' ? 'Enviado' : tone === 'error' ? 'Erro' : tone === 'loading' ? 'Sincronizando' : 'Pronto';
+    }
+
+    function showFeedback(message, tone = 'error') {
+      els.formFeedback.hidden = !message;
+      els.formFeedback.textContent = message || '';
+      els.formFeedback.style.borderColor = tone === 'error'
+        ? 'rgba(255, 111, 145, 0.24)'
+        : tone === 'success'
+          ? 'rgba(94, 240, 168, 0.24)'
+          : 'rgba(255, 255, 255, 0.08)';
+      els.formFeedback.style.color = tone === 'error'
+        ? '#ffb3c5'
+        : tone === 'success'
+          ? '#bcffd8'
+          : 'var(--muted)';
+    }
+
+    function makeSkeleton() {
+      return `
+        <article class="entry loader" aria-hidden="true">
+          <div class="skeleton short"></div>
+          <div class="skeleton mid"></div>
+          <div class="skeleton long"></div>
+          <div class="skeleton short"></div>
+        </article>
+      `;
+    }
+
+    function renderLoadingFeed() {
+      els.feed.innerHTML = Array.from({ length: 3 }, makeSkeleton).join('');
+    }
+
+    function normalizeEntry(row) {
+      const payload = row?.payload ?? {};
+      return {
+        id: row?.id ?? crypto.randomUUID(),
+        created_at: row?.created_at ?? null,
+        name: esc(payload.name || payload.sender || 'Anônimo'),
+        email: sanitizeEmail(payload.email || ''),
+        mood: esc(payload.mood || 'Esperança'),
+        subject: esc(payload.subject || payload.topic || 'Mensagem positiva para 2026'),
+        message: esc(payload.message || payload.text || ''),
+        note: esc(payload.note || payload.context || ''),
+        source: esc(payload.source || 'positive-signal-2026')
+      };
+    }
+
+    function renderFeed(entries) {
+      if (!entries.length) {
+        els.feed.innerHTML = `
+          <div class="empty">
+            Nenhuma transmissão ainda. Seja a primeira pessoa a enviar uma mensagem positiva para 2026.
+          </div>
+        `;
+        return;
+      }
+
+      els.feed.innerHTML = entries.map((entry) => `
+        <article class="entry">
+          <div class="entry-head">
+            <div>
+              <div class="entry-name"></div>
+              <div class="helper">${entry.email ? entry.email : 'email oculto'}</div>
+            </div>
+            <div class="entry-time">${formatDate(entry.created_at)}</div>
+          </div>
+          <p class="entry-text"></p>
+          <div class="entry-footer">
+            <span class="tag accent">${entry.mood}</span>
+            <span class="tag">${entry.subject}</span>
+            ${entry.note ? `<span class="tag">${entry.note}</span>` : ''}
+          </div>
+        </article>
+      `).join('');
+
+      [...els.feed.querySelectorAll('.entry')].forEach((node, index) => {
+        const entry = entries[index];
+        node.querySelector('.entry-name').textContent = entry.name;
+        node.querySelector('.entry-text').textContent = entry.message || 'Mensagem vazia';
+      });
+    }
+
+    function updatePreview() {
+      const name = esc(els.name.value) || 'Nome ainda não definido';
+      const email = sanitizeEmail(els.email.value) || 'email';
+      const mood = esc(els.mood.value) || 'Esperança';
+      const subject = esc(els.subject.value) || 'Mensagem positiva para 2026';
+      const message = esc(els.message.value) || 'A sua mensagem aparecerá aqui enquanto você escreve.';
+      const note = esc(els.note.value) || 'Sem nota adicional';
+
+      els.previewName.textContent = name;
+      els.previewMood.textContent = mood;
+      els.previewSubject.textContent = subject;
+      els.previewLead.textContent = message;
+      els.previewMessage.textContent = message;
+      els.previewTimestamp.textContent = new Intl.DateTimeFormat('pt-BR', {
+        day: '2-digit',
+        month: 'short',
+        hour: '2-digit',
+        minute: '2-digit'
+      }).format(new Date());
+      els.previewNote.textContent = note;
+      els.previewTagName.textContent = name === 'Nome ainda não definido' ? 'Nome' : name;
+      els.previewTagEmail.textContent = email;
+      els.previewState.textContent = messages[els.submitButton.disabled ? 'sending' : 'idle'];
+
+      const isTyping = Boolean(esc(els.name.value) || esc(els.email.value) || esc(els.message.value) || esc(els.note.value));
+      if (isTyping) {
+        setStatus(messages.typing);
+      } else if (!state.sending) {
+        setStatus(messages.idle);
+      }
+    }
+
+    function persistDraft() {
+      try {
+        const draft = {
+          name: els.name.value,
+          email: els.email.value,
+          mood: els.mood.value,
+          subject: els.subject.value,
+          message: els.message.value,
+          note: els.note.value
+        };
+        localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+      } catch {
+        // Ignore storage failures in restricted environments.
+      }
+    }
+
+    function restoreDraft() {
+      try {
+        const raw = localStorage.getItem(DRAFT_KEY);
+        if (!raw) return;
+        const draft = JSON.parse(raw);
+        els.name.value = draft.name || '';
+        els.email.value = draft.email || '';
+        els.mood.value = draft.mood || 'Esperança';
+        els.subject.value = draft.subject || 'Mensagem positiva para 2026';
+        els.message.value = draft.message || '';
+        els.note.value = draft.note || '';
+      } catch {
+        localStorage.removeItem(DRAFT_KEY);
+      }
+    }
+
+    async function loadFeed() {
+      state.loading = true;
+      state.feedError = null;
+      renderLoadingFeed();
+      setStatus(messages.loading, 'loading');
+      showFeedback('', 'neutral');
+
+      const [feedResult, countResult] = await Promise.all([
+        supabase
+          .from(TABLE_NAME)
+          .select('id,payload,created_at')
+          .order('created_at', { ascending: false })
+          .limit(6),
+        supabase
+          .from(TABLE_NAME)
+          .select('id', { count: 'exact', head: true })
+      ]);
+
+      const feedError = feedResult.error || countResult.error;
+      if (feedError) {
+        state.loading = false;
+        state.feedError = feedError.message || 'Erro ao carregar o mural';
+        els.feed.innerHTML = `
+          <div class="error-block">
+            Não foi possível sincronizar o mural no momento. Tente novamente em instantes.
+            <div class="helper" style="margin-top: 8px;">${state.feedError}</div>
+          </div>
+        `;
+        setConnection(false, 'falha ao ler o mural');
+        setStatus(messages.error, 'error');
+        els.metricCount.textContent = '--';
+        els.metricSync.textContent = '--';
+        return;
+      }
+
+      const entries = (feedResult.data || []).map(normalizeEntry);
+      state.entries = entries;
+      state.count = countResult.count ?? entries.length;
+      state.lastSync = new Date().toISOString();
+      state.loading = false;
+
+      renderFeed(entries);
+      els.metricCount.textContent = String(state.count);
+      els.metricSync.textContent = formatDate(state.lastSync);
+      setConnection(true, 'mural sincronizado');
+      setStatus(entries.length ? 'Mural pronto' : 'Mural vazio', entries.length ? 'success' : 'neutral');
+    }
+
+    function validateForm() {
+      const name = esc(els.name.value);
+      const email = sanitizeEmail(els.email.value);
+      const message = esc(els.message.value);
+      const subject = esc(els.subject.value);
+
+      if (name.length < 2) return 'Informe um nome com pelo menos 2 caracteres.';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Informe um email válido.';
+      if (subject.length < 3) return 'Defina um assunto com pelo menos 3 caracteres.';
+      if (message.length < 12) return 'A mensagem precisa ter pelo menos 12 caracteres.';
+      return '';
+    }
+
+    async function submitForm(event) {
+      event.preventDefault();
+      const validationError = validateForm();
+      if (validationError) {
+        showFeedback(validationError, 'error');
+        toast('error', 'Validação pendente', validationError);
+        return;
+      }
+
+      state.sending = true;
+      els.submitButton.disabled = true;
+      els.refreshButton.disabled = true;
+      els.retryButton.disabled = true;
+      els.submitIcon.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Transmitindo...</span>';
+      setStatus(messages.sending, 'loading');
+      showFeedback('', 'neutral');
+      updatePreview();
+
+      const payload = {
+        name: esc(els.name.value),
+        email: sanitizeEmail(els.email.value),
+        message: esc(els.message.value),
+        mood: esc(els.mood.value),
+        subject: esc(els.subject.value),
+        note: esc(els.note.value),
+        source: 'gerar-gina-focada-enviar-mensagens',
+        year: 2026,
+        locale: navigator.language || 'pt-BR',
+        userAgent: navigator.userAgent,
+        submittedAt: new Date().toISOString()
+      };
+
+      const result = await supabase
+        .from(TABLE_NAME)
+        .insert({ payload })
+        .select('id,payload,created_at')
+        .single();
+
+      state.sending = false;
+      els.submitButton.disabled = false;
+      els.refreshButton.disabled = false;
+      els.retryButton.disabled = false;
+      els.submitIcon.textContent = 'Enviar mensagem';
+      updatePreview();
+
+      if (result.error) {
+        const message = result.error.message || 'Não foi possível salvar no Supabase.';
+        showFeedback(message, 'error');
+        setConnection(false, 'erro ao gravar o sinal');
+        setStatus(messages.error, 'error');
+        toast('error', 'Falha ao salvar', message);
+        return;
+      }
+
+      const entry = normalizeEntry(result.data);
+      state.entries = [entry, ...state.entries].slice(0, 6);
+      state.count = typeof state.count === 'number' ? state.count + 1 : state.entries.length;
+      state.lastSync = new Date().toISOString();
+
+      renderFeed(state.entries);
+      els.metricCount.textContent = String(state.count);
+      els.metricSync.textContent = formatDate(state.lastSync);
+      setConnection(true, 'mensagem salva');
+      setStatus(messages.success, 'success');
+      showFeedback('Mensagem salva no Supabase com sucesso.', 'success');
+      toast('success', 'Mensagem salva', 'O registro foi persistido no mural.');
+
+      els.form.reset();
+      els.mood.value = 'Esperança';
+      els.subject.value = 'Mensagem positiva para 2026';
+      localStorage.removeItem(DRAFT_KEY);
+      updatePreview();
+    }
+
+    function init() {
+      restoreDraft();
+      renderLoadingFeed();
+      updatePreview();
+      loadFeed().catch((error) => {
+        const message = error?.message || 'Erro inesperado';
+        state.loading = false;
+        els.feed.innerHTML = `<div class="error-block">Erro inesperado ao carregar o mural.<div class="helper" style="margin-top: 8px;">${message}</div></div>`;
+        setConnection(false, 'falha inesperada');
+        setStatus(messages.error, 'error');
+      });
+    }
+
+    ['input', 'change'].forEach((eventName) => {
+      els.form.addEventListener(eventName, () => {
+        updatePreview();
+        persistDraft();
+      });
+    });
+
+    els.form.addEventListener('submit', submitForm);
+    els.refreshButton.addEventListener('click', () => loadFeed().catch((error) => {
+      toast('error', 'Falha ao recarregar', error?.message || 'Não foi possível atualizar o mural.');
+    }));
+    els.retryButton.addEventListener('click', () => loadFeed().catch((error) => {
+      toast('error', 'Falha ao recarregar', error?.message || 'Não foi possível atualizar o mural.');
+    }));
+
+    init();
+  </script>
+</body>
+</html>
